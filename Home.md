@@ -1,1 +1,1 @@
-Welcome to the MPDL-Cam wiki!
+Welcome to the LabCam wiki!
